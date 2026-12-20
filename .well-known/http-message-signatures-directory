@@ -1,0 +1,9 @@
+{
+  "keys": [
+    {
+      "crv": "Ed25519",
+      "x": "kHGQvLsTNdvmsDxBNQQxlZ-u1vc3wEo2d1JBMaQKOao",
+      "kty": "OKP"
+    }
+  ]
+}
